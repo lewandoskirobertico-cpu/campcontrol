@@ -1,0 +1,42 @@
+# ------------------------------
+# Django & API Core
+# ------------------------------
+Django>=5.0,<6.0
+djangorestframework>=3.15.2
+djangorestframework-simplejwt>=5.3.1
+django-cors-headers>=4.3.1
+
+# ------------------------------
+# Base de datos (MySQL o PostgreSQL)
+# ------------------------------
+mysqlclient>=3.1.4         # Si usas MySQL en AWS RDS
+# psycopg2-binary>=2.9.9     # Si prefieres PostgreSQL, descomenta esta línea
+
+# ------------------------------
+# AWS Integrations
+# ------------------------------
+boto3>=1.35.0               # Conexión a S3, SNS, Cognito, etc.
+botocore>=1.35.0
+
+# ------------------------------
+# Archivos y almacenamiento
+# ------------------------------
+Pillow>=10.4.0              # Para manejar imágenes en Django
+django-storages>=1.14.3     # Para conectar FileField/ImageField con AWS S3
+
+# ------------------------------
+# Seguridad y utilidades
+# ------------------------------
+python-dotenv>=1.0.1        # Para variables de entorno (.env)
+requests>=2.32.3            # Para llamadas HTTP (por ejemplo, API WhatsApp)
+gunicorn>=22.0.0            # Servidor WSGI de producción (Elastic Beanstalk / EC2)
+whitenoise>=6.6.0           # Servir archivos estáticos si es necesario
+
+# ------------------------------
+# Desarrollo y depuración
+# ------------------------------
+django-debug-toolbar>=4.3.0 # (opcional, solo en entorno local)
+
+
+
+whitenoise>=6.0.0
